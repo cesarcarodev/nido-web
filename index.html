@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIDO — Inmobiliaria</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">NIDO<span>.</span></div>
+  <div class="nav-links">
+    <a onclick="goTo('propiedades')">Propiedades</a>
+    <a onclick="goTo('servicios')">Servicios</a>
+    <a onclick="goTo('contacto')">Contacto</a>
+  </div>
+  <button class="nav-cta" onclick="goTo('contacto')">Solicitar info</button>
+  <button class="hamburger" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a onclick="goTo('propiedades');toggleMenu()">Propiedades</a>
+  <a onclick="goTo('servicios');toggleMenu()">Servicios</a>
+  <a onclick="goTo('contacto');toggleMenu()">Contacto</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Inmobiliaria · Benidorm · Costa Blanca</div>
+    <h1 class="hero-h1">TU HOGAR<br><span class="outline">IDEAL.</span></h1>
+    <p class="hero-desc">Más de 200 propiedades en la Costa Blanca. Compramos, vendemos y alquilamos con total transparencia.</p>
+    <div class="hero-btns">
+      <button class="btn-green" onclick="goTo('propiedades')">Ver propiedades</button>
+      <button class="btn-outline" onclick="goTo('contacto')">Hablar con un agente</button>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hs-num">+200</div><div class="hs-label">Propiedades</div></div>
+      <div><div class="hs-num">15</div><div class="hs-label">Años</div></div>
+      <div><div class="hs-num">98%</div><div class="hs-label">Satisfacción</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+  <img src="img/hero.jpg" alt="Propiedad">
+    <div class="hero-img-badge">
+      <div class="price">desde 180.000€</div>
+      <div class="price-label">Propiedades en venta</div>
+    </div>
+  </div>
+</section>
+
+<section class="propiedades" id="propiedades">
+  <div class="sec-header">
+    <div>
+      <p class="sec-tag">Destacados</p>
+      <h2 class="sec-title">Propiedades</h2>
+    </div>
+    <p class="sec-note">Actualizamos el catálogo cada semana.</p>
+  </div>
+  <div class="props-grid">
+    <div class="prop-card">
+      <div class="prop-img"><img src="img/prop1.jpg" alt="Apartamento"><span class="prop-badge">Venta</span></div>
+      <div class="prop-info">
+        <div class="prop-price">245.000€</div>
+        <div class="prop-name">Apartamento con vistas al mar</div>
+        <div class="prop-loc">📍 Benidorm, Alicante</div>
+        <div class="prop-features">
+          <span class="prop-feat">🛏 3 hab</span>
+          <span class="prop-feat">🚿 2 baños</span>
+          <span class="prop-feat">📐 95m²</span>
+        </div>
+      </div>
+    </div>
+    <div class="prop-card">
+      <div class="prop-img"><img src="img/prop2.jpg" alt="Villa"><span class="prop-badge alquiler">Alquiler</span></div>
+      <div class="prop-info">
+        <div class="prop-price">1.200€/mes</div>
+        <div class="prop-name">Villa con piscina privada</div>
+        <div class="prop-loc">📍 Finestrat, Alicante</div>
+        <div class="prop-features">
+          <span class="prop-feat">🛏 4 hab</span>
+          <span class="prop-feat">🚿 3 baños</span>
+          <span class="prop-feat">📐 180m²</span>
+        </div>
+      </div>
+    </div>
+    <div class="prop-card">
+      <div class="prop-img"><img src="img/prop3.jpg" alt="Piso"><span class="prop-badge">Venta</span></div>
+      <div class="prop-info">
+        <div class="prop-price">189.000€</div>
+        <div class="prop-name">Piso céntrico reformado</div>
+        <div class="prop-loc">📍 Altea, Alicante</div>
+        <div class="prop-features">
+          <span class="prop-feat">🛏 2 hab</span>
+          <span class="prop-feat">🚿 1 baño</span>
+          <span class="prop-feat">📐 72m²</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="servicios" id="servicios">
+  <div class="sec-header">
+    <div>
+      <p class="sec-tag">Cómo te ayudamos</p>
+      <h2 class="sec-title">Servicios</h2>
+    </div>
+  </div>
+  <div class="sv-grid">
+    <div class="sv-card">
+      <div class="sv-icon">🏠</div>
+      <div class="sv-name">Compra y venta</div>
+      <div class="sv-desc">Asesoramiento completo en todo el proceso. Valoración gratuita de tu propiedad en menos de 48h.</div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-icon">🔑</div>
+      <div class="sv-name">Alquiler</div>
+      <div class="sv-desc">Gestión integral del alquiler. Buscamos al inquilino ideal y nos encargamos de todo el papeleo.</div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-icon">📋</div>
+      <div class="sv-name">Asesoría legal</div>
+      <div class="sv-desc">Equipo jurídico propio. Contratos, notaría, registro de la propiedad. Sin sorpresas.</div>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="contacto-inner">
+    <div class="sec-header">
+      <div>
+        <p class="sec-tag">Hablemos</p>
+        <h2 class="sec-title">Solicitar información</h2>
+      </div>
+      <p class="sec-note">Te respondemos en menos de 2 horas.</p>
+    </div>
+    <div class="form-grid">
+      <div class="fg"><label>Nombre</label><input type="text" id="res-nombre" placeholder="Tu nombre completo"></div>
+      <div class="fg"><label>Teléfono</label><input type="tel" id="res-tel" placeholder="+34 600 000 000"></div>
+      <div class="fg"><label>Email</label><input type="email" placeholder="tu@email.com"></div>
+      <div class="fg"><label>Operación</label>
+        <select><option>Quiero comprar</option><option>Quiero vender</option><option>Quiero alquilar</option><option>Quiero arrendar mi piso</option></select>
+      </div>
+      <div class="fg full"><label>Mensaje</label><textarea placeholder="Cuéntanos qué buscas..."></textarea></div>
+      <div class="fg full" style="padding:0;">
+        <button class="btn-submit" onclick="enviarForm()">Solicitar información →</button>
+        <div class="success-msg" id="success-msg">✓ Mensaje recibido — te contactamos en menos de 2 horas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2025 <span>NIDO</span> Inmobiliaria · Benidorm · Costa Blanca</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
